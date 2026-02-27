@@ -1868,6 +1868,15 @@ importers:
         specifier: ^0.7.0
         version: 0.7.3
 
+  packages/next-org:
+    dependencies:
+      '@orgajs/loader':
+        specifier: '>=4.0.0'
+        version: 4.4.4
+      '@orgajs/react':
+        specifier: '>=4.0.0'
+        version: 4.2.1(react@19.3.0-canary-98ce535f-20260226)
+
   packages/next-playwright:
     devDependencies:
       typescript:
@@ -4958,6 +4967,23 @@ packages:
     resolution: {integrity: sha512-O0hdKt4K31i8fpq8Bw5RfdPVAqm0EdduBUcluPo2MRcfCOwUEf5JlnvRhf/J0ezOYOD8jQ/LumYZxOVi/XK/BA==}
     engines: {node: '>= 20.0.0'}
 
+  '@orgajs/loader@4.4.4':
+    resolution: {integrity: sha512-gGR4BZVgB79nGlrjEOTRzK0xWNH2l58UGGK+InrVdUA+/5En6oIHqsH1RDoB4frmItkhqxuzUUk5A1yeQ9PJaw==}
+
+  '@orgajs/orgx@2.6.1':
+    resolution: {integrity: sha512-fMQDMTonVkLhz74lkLfL8docAeTNVAnf23cviMWEsKwGhFdfOOvDiQ4uLiePeCTqQRhQ7z5iiiXldpGKUPN9AQ==}
+
+  '@orgajs/react@4.2.1':
+    resolution: {integrity: sha512-TUpd13LrDDNwcdwFkqdTbBq5OKJcMWHNQ6CHiUq4Cg61hO9+vrkUx3NKodPNMUXUHboztPUVOhw9+0lx9t4GKw==}
+    peerDependencies:
+      react: npm:react@19.3.0-canary-98ce535f-20260226
+
+  '@orgajs/reorg-parse@4.4.1':
+    resolution: {integrity: sha512-zasLsdTm6XAt1Uk76xnYNNHDwOktj1kf/QoUkE81lvlZKlhaq6D1HOtSSdel777Y4mT2bCSpg4YmeLQo6SX1AQ==}
+
+  '@orgajs/reorg-rehype@4.3.9':
+    resolution: {integrity: sha512-g+0jKMC9S94GM1ryuQVkGPkVGZlm83AD9d5ve5C+b0xxlD4pIfcDt8UHMEbsyHwGS/feyYJ0kUKqVKYtPbpoSA==}
+
   '@picocss/pico@1.5.10':
     resolution: {integrity: sha512-+LafMsrwPxXQMk6sI///TmSInCwwZmq+K7SikyL3N/4GhhwzyPC+TQLUEqmrLyjluR+uIpFFcqjty30Rtr6GxQ==}
 
@@ -7623,6 +7649,10 @@ packages:
     resolution: {integrity: sha512-97a+l2LBU3Op3bBQEff79i/E4jMD2ZLFD8rHx9B6mXyB2uQwhJQYfiDqUwtfjF4QA1F2qs//N6Cw8LetMbQjcw==}
     hasBin: true
 
+  astring@1.9.0:
+    resolution: {integrity: sha512-LElXdjswlqjWrPpJFg1Fx4wpkOCxj1TDHlSV4PlaRxHGWko024xICaa97ZkMfs6DRKlCguiAI+rbXv5GWwXIkg==}
+    hasBin: true
+
   async-listen@3.0.1:
     resolution: {integrity: sha512-cWMaNwUJnf37C/S5TfCkk/15MwbPRwVYALA2jtjkbHjCmAPiDXyNJy2q3p1KAZzDLHAWyarUWSujUoHR4pEgrA==}
     engines: {node: '>= 14'}
@@ -9196,6 +9226,15 @@ packages:
   data-view-byte-offset@1.0.1:
     resolution: {integrity: sha512-BS8PfmtDGnrgYdOonGZQdLZslWIeCGFP9tpan0hi1Co2Zr2NKADsvGYA8XxuG/4UWgJ6Cjtv+YJnB6MM69QGlQ==}
     engines: {node: '>= 0.4'}
+
+  date-fns-tz@2.0.1:
+    resolution: {integrity: sha512-fJCG3Pwx8HUoLhkepdsP7Z5RsucUi+ZBOxyM5d0ZZ6c4SdYustq0VMmOu6Wf7bli+yS/Jwp91TOCqn9jMcVrUA==}
+    peerDependencies:
+      date-fns: 2.x
+
+  date-fns@2.30.0:
+    resolution: {integrity: sha512-fnULvOpxnC5/Vg3NCiWelDsLiUc9bRwAPs/+LfTLNvetFCtCTN+yQz15C/fs4AwX1R9K5GLtLfn8QW+dWisaAw==}
+    engines: {node: '>=0.11'}
 
   dateformat@3.0.3:
     resolution: {integrity: sha512-jyCETtSl3VMZMWeRo7iY1FL19ges1t55hMo5yaam4Jrsm5EPL89UQkoQRyiI+Yf4k8r2ZpdngkV8hr1lIdjb3Q==}
@@ -11182,8 +11221,14 @@ packages:
   hast-util-embedded@1.0.6:
     resolution: {integrity: sha512-JQMW+TJe0UAIXZMjCJ4Wf6ayDV9Yv3PBDPsHD4ExBpAspJ6MOcCX+nzVF+UJVv7OqPcg852WEMSHQPoRA+FVSw==}
 
+  hast-util-from-html@2.0.3:
+    resolution: {integrity: sha512-CUSRHXyKjzHov8yKsQjGOElXy/3EKpyX56ELnkHH34vDVw1N1XSQ1ZcAvTyAPtGqLTuKP/uxM+aLkSPqF/EtMw==}
+
   hast-util-from-parse5@6.0.1:
     resolution: {integrity: sha512-jeJUWiN5pSxW12Rh01smtVkZgZr33wBokLzKLwinYOUfSzm1Nl/c3GUGebDyOKjdsRgMvoVbV0VpAcpjF4NrJA==}
+
+  hast-util-from-parse5@8.0.3:
+    resolution: {integrity: sha512-3kxEVkEKt0zvcZ3hCRYI8rqrgwtlIOFMWkbclACvjlDw8Li9S2hk/d51OI0nr/gIpdMHNepwgOKqZ/sy0Clpyg==}
 
   hast-util-has-property@1.0.4:
     resolution: {integrity: sha512-ghHup2voGfgFoHMGnaLHOjbYFACKrRh9KFttdCzMCbFoBMJXiNi2+XTrPP8+q6cDJM/RSqlCfVWrjp1H201rZg==}
@@ -11196,6 +11241,9 @@ packages:
 
   hast-util-parse-selector@2.2.5:
     resolution: {integrity: sha512-7j6mrk/qqkSehsM92wQjdIgWM2/BW61u/53G6xmC8i1OmEdKLHbk419QKQUjz6LglWsfqoiHmyMRkP1BGjecNQ==}
+
+  hast-util-parse-selector@4.0.0:
+    resolution: {integrity: sha512-wkQCkSYoOGCRKERFWcxMVMOcYE2K1AaNLU8DXS9arxnLOUEWbOXKXiJUNzEpqZ3JOKpnha3jkFrumEjVliDe7A==}
 
   hast-util-phrasing@1.0.5:
     resolution: {integrity: sha512-P3uxm+8bnwcfAS/XpGie9wMmQXAQqsYhgQQKRwmWH/V6chiq0lmTy8KjQRJmYjusdMtNKGCUksdILSZy1suSpQ==}
@@ -11232,6 +11280,9 @@ packages:
 
   hastscript@6.0.0:
     resolution: {integrity: sha512-nDM6bvd7lIqDUiYEiu5Sl/+6ReP0BMk/2f4U/Rooccxkj0P5nm+acM5PrGJ/t5I8qPGiqZSE6hVAwZEdZIvP4w==}
+
+  hastscript@9.0.1:
+    resolution: {integrity: sha512-g7df9rMFX/SPi34tyGCyUBREQoKkapwdY/T04Qn9TDWfHhAYt4/I0gMVirzK5wEzeUqIjEB+LXC/ypb7Aqno5w==}
 
   he@1.2.0:
     resolution: {integrity: sha512-F/1DnUGPopORZi0ni+CvrCgHQ5FyEAHRLSApuYWMmrbSwoN2Mn/7k+Gl38gJnR7yyDZk6WLXwiGod1JOWNDKGw==}
@@ -13637,6 +13688,11 @@ packages:
     engines: {node: '>=4.0.0'}
     hasBin: true
 
+  mime@3.0.0:
+    resolution: {integrity: sha512-jSCU7/VB1loIWBZe14aEYHU/+1UMEHoaO7qxCOVJOw9GgH72VAWppxNcjU+x9a2k3GSIBXNKxXQFqRvvZ7vr3A==}
+    engines: {node: '>=10.0.0'}
+    hasBin: true
+
   mimic-fn@1.2.0:
     resolution: {integrity: sha512-jf84uxzwiuiIVKiOLpfYk7N46TSy8ubTonmneY9vrpHNAnp0QBt2BxWV9dO3/j+BoVAb+a5G6YDPW3M5HOdMWQ==}
     engines: {node: '>=4'}
@@ -14225,6 +14281,9 @@ packages:
     engines: {node: '>=8.9'}
     hasBin: true
 
+  oast-to-hast@4.5.1:
+    resolution: {integrity: sha512-zCyGviaAL9JPkdM/6PxKtXcdMMpEopimob+IMayG09r9een0sp0JTfp5VaeSq9frV7b3ynJcPjKH9kPtUPSWrA==}
+
   oauth-sign@0.9.0:
     resolution: {integrity: sha512-fexhUFFPTGV8ybAtSIGbV6gOkSv8UtRbDBnAyLQw4QPKkgNlsH2ByPGtMUqdWkos6YCRmAqViwgZrJc/mRDzZQ==}
 
@@ -14373,6 +14432,9 @@ packages:
   ora@5.4.1:
     resolution: {integrity: sha512-5b6Y85tPxZZ7QytO+BQzysW31HJku27cRIlkbAXaNx+BdcVi+LlRFmVXzeF6a7JCwJpyw5c4b+YSVImQIrBpuQ==}
     engines: {node: '>=10'}
+
+  orga@4.7.1:
+    resolution: {integrity: sha512-7f163963srwEs6WbPzGEYyWgp0NQiWL2XFjNMOdIrIH2mF2qclzHqY3C3rZVwiRHDmgt1pLuHKbTC8P6j6QXcQ==}
 
   os-browserify@0.3.0:
     resolution: {integrity: sha512-gjcpUc3clBf9+210TRaDWbf+rZZZEshZ+DlXMRCeAjp0xhTrnQsKHypIy1J3d5hKdUzj69t708EHtU8P6bUn0A==}
@@ -17499,6 +17561,9 @@ packages:
     resolution: {integrity: sha512-wiBrwC1EhBelW12Zy26JeOUkQ5mRu+5o8rpsJk5+2t+Y5vE7e842qtZDQ2g1NpX/29HdyFeJ4nSIhI47ENSxlQ==}
     engines: {node: '>=0.10'}
 
+  text-kit@4.5.1:
+    resolution: {integrity: sha512-f6Q0eXek4NuPh+PX1TnOpXXaFKmQRbvTFPBJsQUIfEoU2O15JajAU7XVNu55yDdSg/uPP89IRNZYA/3XPaPioQ==}
+
   text-table@0.2.0:
     resolution: {integrity: sha512-N+8UisAXDGk8PFXP4HAzVR9nbfmVJ3zYLAWiTIoqC5v5isinhr+r5uaO8+7r3BMfuNIufIsA7RdpVgacC2cSpw==}
 
@@ -18372,6 +18437,9 @@ packages:
   vfile-location@4.0.1:
     resolution: {integrity: sha512-JDxPlTbZrZCQXogGheBHjbRWjESSPEak770XwWPfw5mTc1v1nWGLB/apzZxsx8a0SJVfF8HK8ql8RD308vXRUw==}
 
+  vfile-location@5.0.3:
+    resolution: {integrity: sha512-5yXvWDEgqeiYiBe1lbxYF7UMAIm/IcopxMHrMQDq3nvKcjPKIhZklUKL+AE7J7uApI4kwe2snsK+eI6UTj9EHg==}
+
   vfile-message@2.0.4:
     resolution: {integrity: sha512-DjssxRGkMvifUOJre00juHoP9DPWuzjxKuMDrhNbk2TdaYYBNMStsNhEOt3idrtI12VQYM/1+iM0KOzXi4pxwQ==}
 
@@ -18459,6 +18527,9 @@ packages:
 
   web-namespaces@1.1.4:
     resolution: {integrity: sha512-wYxSGajtmoP4WxfejAPIr4l0fVh+jeMXZb08wNc0tMg6xsfZXj3cECqIK0G7ZAqUq0PP8WlMDtaOGVBTAWztNw==}
+
+  web-namespaces@2.0.1:
+    resolution: {integrity: sha512-bKr1DkiNa2krS7qxNtdrtHAmzuYGFQLiQ13TsorsdT6ULTkPLKuu5+GsFpDlg6JFjUTwX2DyhMPG2be8uPrqsQ==}
 
   web-vitals@4.2.1:
     resolution: {integrity: sha512-U6bAxeudnhDqcXNl50JC4hLlqox9DZnngxfISZm3DMZnonW35xtJOVUc091L+DOY+6hVZVpKXoiCP0RiT6339Q==}
@@ -22248,6 +22319,49 @@ snapshots:
 
   '@orama/orama@3.1.13': {}
 
+  '@orgajs/loader@4.4.4':
+    dependencies:
+      '@orgajs/orgx': 2.6.1
+      vfile-reporter: 8.1.1
+    transitivePeerDependencies:
+      - supports-color
+
+  '@orgajs/orgx@2.6.1':
+    dependencies:
+      '@orgajs/reorg-parse': 4.4.1
+      '@orgajs/reorg-rehype': 4.3.9
+      acorn: 8.14.0
+      acorn-jsx: 5.3.2(acorn@8.14.0)
+      astring: 1.9.0
+      estree-util-build-jsx: 3.0.1
+      estree-util-is-identifier-name: 3.0.0
+      estree-util-to-js: 2.0.0
+      estree-walker: 3.0.3
+      hast-util-to-estree: 3.1.3
+      periscopic: 3.1.0
+      recma-build-jsx: 1.0.0
+      recma-jsx: 1.0.1(acorn@8.14.0)
+      recma-stringify: 1.0.0
+      source-map: 0.7.4
+      unified: 11.0.5
+      unist-util-position-from-estree: 2.0.0
+      unist-util-stringify-position: 4.0.0
+      vfile: 6.0.3
+    transitivePeerDependencies:
+      - supports-color
+
+  '@orgajs/react@4.2.1(react@19.3.0-canary-98ce535f-20260226)':
+    dependencies:
+      react: 19.3.0-canary-98ce535f-20260226
+
+  '@orgajs/reorg-parse@4.4.1':
+    dependencies:
+      orga: 4.7.1
+
+  '@orgajs/reorg-rehype@4.3.9':
+    dependencies:
+      oast-to-hast: 4.5.1
+
   '@picocss/pico@1.5.10': {}
 
   '@pkgjs/parseargs@0.11.0':
@@ -25139,6 +25253,8 @@ snapshots:
 
   astring@1.8.4: {}
 
+  astring@1.9.0: {}
+
   async-listen@3.0.1: {}
 
   async-retry@1.2.1:
@@ -27070,6 +27186,14 @@ snapshots:
       call-bound: 1.0.4
       es-errors: 1.3.0
       is-data-view: 1.0.2
+
+  date-fns-tz@2.0.1(date-fns@2.30.0):
+    dependencies:
+      date-fns: 2.30.0
+
+  date-fns@2.30.0:
+    dependencies:
+      '@babel/runtime': 7.27.0
 
   dateformat@3.0.3: {}
 
@@ -29748,6 +29872,15 @@ snapshots:
     dependencies:
       hast-util-is-element: 1.1.0
 
+  hast-util-from-html@2.0.3:
+    dependencies:
+      '@types/hast': 3.0.4
+      devlop: 1.1.0
+      hast-util-from-parse5: 8.0.3
+      parse5: 7.1.2
+      vfile: 6.0.3
+      vfile-message: 4.0.2
+
   hast-util-from-parse5@6.0.1:
     dependencies:
       '@types/parse5': 5.0.3
@@ -29756,6 +29889,17 @@ snapshots:
       vfile: 4.2.1
       vfile-location: 3.2.0
       web-namespaces: 1.1.4
+
+  hast-util-from-parse5@8.0.3:
+    dependencies:
+      '@types/hast': 3.0.4
+      '@types/unist': 3.0.3
+      devlop: 1.1.0
+      hastscript: 9.0.1
+      property-information: 7.1.0
+      vfile: 6.0.3
+      vfile-location: 5.0.3
+      web-namespaces: 2.0.1
 
   hast-util-has-property@1.0.4: {}
 
@@ -29767,6 +29911,10 @@ snapshots:
   hast-util-is-element@1.1.0: {}
 
   hast-util-parse-selector@2.2.5: {}
+
+  hast-util-parse-selector@4.0.0:
+    dependencies:
+      '@types/hast': 3.0.4
 
   hast-util-phrasing@1.0.5:
     dependencies:
@@ -29882,6 +30030,14 @@ snapshots:
       hast-util-parse-selector: 2.2.5
       property-information: 5.6.0
       space-separated-tokens: 1.1.5
+
+  hastscript@9.0.1:
+    dependencies:
+      '@types/hast': 3.0.4
+      comma-separated-tokens: 2.0.3
+      hast-util-parse-selector: 4.0.0
+      property-information: 7.1.0
+      space-separated-tokens: 2.0.2
 
   he@1.2.0: {}
 
@@ -33317,6 +33473,8 @@ snapshots:
 
   mime@2.5.2: {}
 
+  mime@3.0.0: {}
+
   mimic-fn@1.2.0: {}
 
   mimic-fn@2.1.0: {}
@@ -33979,6 +34137,14 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
+  oast-to-hast@4.5.1:
+    dependencies:
+      hast-util-from-html: 2.0.3
+      mime: 3.0.0
+      orga: 4.7.1
+      parse5: 7.1.2
+      unist-util-position: 5.0.0
+
   oauth-sign@0.9.0: {}
 
   object-assign@3.0.0: {}
@@ -34181,6 +34347,12 @@ snapshots:
       log-symbols: 4.1.0
       strip-ansi: 6.0.0
       wcwidth: 1.0.1
+
+  orga@4.7.1:
+    dependencies:
+      date-fns: 2.30.0
+      date-fns-tz: 2.0.1(date-fns@2.30.0)
+      text-kit: 4.5.1
 
   os-browserify@0.3.0: {}
 
@@ -37901,6 +38073,8 @@ snapshots:
 
   text-extensions@1.9.0: {}
 
+  text-kit@4.5.1: {}
+
   text-table@0.2.0: {}
 
   then-fs@2.0.0:
@@ -38815,6 +38989,11 @@ snapshots:
       '@types/unist': 2.0.3
       vfile: 5.3.6
 
+  vfile-location@5.0.3:
+    dependencies:
+      '@types/unist': 3.0.3
+      vfile: 6.0.3
+
   vfile-message@2.0.4:
     dependencies:
       '@types/unist': 2.0.3
@@ -38948,6 +39127,8 @@ snapshots:
       defaults: 1.0.3
 
   web-namespaces@1.1.4: {}
+
+  web-namespaces@2.0.1: {}
 
   web-vitals@4.2.1: {}
 

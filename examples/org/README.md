@@ -1,21 +1,29 @@
 # Example app with Org
 
-This example shows using [org-mode](https://orgmode.org/) files as top level pages for your Next.js app.
+This example shows using [org-mode](https://orgmode.org/) files as top level pages for your next.js app.
 
-## How to use (local repo)
+## Deploy your own
 
-This example currently depends on the local `packages/next-org` package in this repository.
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/vercel/next.js/tree/canary/examples/org&project-name=org&repository-name=org)
+
+## How to use
+
+Execute [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app) with [npm](https://docs.npmjs.com/cli/init), [Yarn](https://yarnpkg.com/lang/en/docs/cli/create/), [pnpm](https://pnpm.io), or [Bun](https://bun.sh/docs/cli/bunx) to bootstrap the example:
 
 ```bash
-cd examples/org
-pnpm install --ignore-workspace
-pnpm dev
+npx create-next-app --example org org-app
 ```
 
-Then open `http://localhost:3000`.
+```bash
+yarn create next-app --example org org-app
+```
 
-## What to check quickly
+```bash
+pnpm create next-app --example org org-app
+```
 
-- The home page renders content from `app/message.org`
-- The blog route `http://localhost:3000/blog/hello-world` renders `app/blog/hello-world/page.org`
-- `org-components.tsx` is used as the global components provider hook (`useOrgComponents`)
+```bash
+bunx create-next-app --example org org-app
+```
+
+Deploy it to the cloud with [Vercel](https://vercel.com/new?utm_source=github&utm_medium=readme&utm_campaign=next-example) ([Documentation](https://nextjs.org/docs/app/building-your-application/deploying)).

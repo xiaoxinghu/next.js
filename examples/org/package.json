@@ -6,7 +6,7 @@
     "start": "next start"
   },
   "dependencies": {
-    "@next/org": "file:../../packages/next-org",
+    "@next/org": "canary",
     "@orgajs/loader": "latest",
     "@orgajs/react": "latest",
     "@types/node": "18.11.18",
