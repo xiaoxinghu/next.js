@@ -1,0 +1,22 @@
+{
+  "name": "@next/org",
+  "version": "16.2.0-canary.65",
+  "main": "index.js",
+  "license": "MIT",
+  "repository": {
+    "url": "vercel/next.js",
+    "directory": "packages/next-org"
+  },
+  "peerDependencies": {
+    "@orgajs/loader": ">=4.0.0",
+    "@orgajs/react": ">=7.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@orgajs/loader": {
+      "optional": true
+    },
+    "@orgajs/react": {
+      "optional": true
+    }
+  }
+}
