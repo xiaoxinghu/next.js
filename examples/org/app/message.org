@@ -1,0 +1,3 @@
+* Org as a Server Component
+
+This is a demo for rendering Org content as a Server Component.
