@@ -37,5 +37,35 @@ module.exports =
       },
     }
 
+    if (process.env.TURBOPACK) {
+      const orgRule = {
+        loaders: [loader],
+        as: '*.tsx',
+        condition: {
+          path: extension,
+        },
+      }
+
+      // Keep a unique glob key to reduce accidental rule ordering collisions.
+      let wildcardGlob = '{*,next-org-rule}'
+      let wildcardRule = inputConfig.turbopack?.rules?.[wildcardGlob] ?? []
+      wildcardRule = [
+        ...(Array.isArray(wildcardRule) ? wildcardRule : [wildcardRule]),
+        orgRule,
+      ]
+
+      nextConfig.turbopack = {
+        ...inputConfig?.turbopack,
+        rules: {
+          ...inputConfig?.turbopack?.rules,
+          [wildcardGlob]: wildcardRule,
+        },
+        resolveAlias: {
+          ...inputConfig?.turbopack?.resolveAlias,
+          'next-org-import-source-file': '@next/org/org-import-source',
+        },
+      }
+    }
+
     return nextConfig
   }
